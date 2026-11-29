@@ -18,7 +18,7 @@ The exact configuration options may vary depending on your firmware version.
    - **Port**: `80` for HTTP, or `443` if your station supports HTTPS
    - **Path**: `/api/v2/observation/update?` (include the final `?` exactly as shown)
    - **Station ID**: enter the _Station id_ of your station
-   - **Station Key / Password**: enter the _Station password_ of your station. Some apps accept only 63 characters and cut the default 64-character password short; see **Password too long** below
+   - **Station Key / Password**: enter the _Station password_ of your station. Stations with older firmware (`AMBWeatherV4.x`) may need a shorter password; see **Password too long** below
    - **Upload interval**: `300` means 5 minutes. Do not send data more often than once every 5 minutes; otherwise, your requests will be blocked by the rate limiter. You can use a longer interval if needed.
 1. Save your changes by clicking the `Save` button.
 
@@ -26,6 +26,6 @@ You can find your _Station id_ and _Station password_ on the station detail page
 
 ## Password too long
 
-If your app cuts the _Station password_ short, your uploads will fail. Go to [My Stations](https://stations.windy.com/stations) and click your station. On the **Connection** tab, find **Station Password**, click **Change**, and set the password length to 32 characters. Then enter the new password as the **Station Key / Password**.
+Stations with firmware `AMBWeatherPro_V5.2.7` or newer work with the default 64-character password. Older firmware (`AMBWeatherV4.x`) may cut it short, and then your uploads fail. In that case, go to [My Stations](https://stations.windy.com/stations) and click your station. On the **Connection** tab, find **Station Password**, click **Change**, and set the password length to 32 characters. Then enter the new password as the **Station Key / Password**.
 
 ![Rotate station password](rotate-password.png)
